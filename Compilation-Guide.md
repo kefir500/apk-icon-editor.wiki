@@ -1,5 +1,3 @@
-## Compilation Guide
-
 ### Linux
 
 TODO
