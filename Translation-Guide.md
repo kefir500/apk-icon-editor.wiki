@@ -27,7 +27,7 @@ The only valid notations are `%1`, `%2` and so on.
 ### SHORTCUTS
 
 Sometimes you will meet the `&` character.
-This character converts the following letter to a shortcut key, for example:
+This character converts the *following* letter to a shortcut key, for example:
 
 - `&File`     – <kbd>F</kbd> keyboard key will open the "File" menu;
 - `&Settings` – <kbd>S</kbd> keyboard key will open the "Settings" dialog;
