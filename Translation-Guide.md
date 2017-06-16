@@ -2,7 +2,7 @@
 
 ### VARIABLES
 
-Expressions, such as `%1`, `%2`, `%3`, etc. are *placeholders for a certain variable*, for example:
+Expressions, such as `%1`, `%2`, `%3`, etc. are *placeholders for certain variables*, for example:
 
 - `Error starting %1` will be automatically converted to:
   - `Error starting Firefox`
