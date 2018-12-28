@@ -35,5 +35,3 @@ This character converts the *following* letter to a shortcut key, for example:
 - `E&xit`     – <kbd>X</kbd> keyboard key will exit the application.
 
 *Defining a shortcut key is up to you*, though there are some standards for any language.
-
-**If a shortcut key is hard to decide, leave the string translation without a "&" sign at all.**
