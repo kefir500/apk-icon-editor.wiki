@@ -4,5 +4,5 @@ Welcome to the **APK Icon Editor** Wiki.
 
 ### Guides
 
+- [[Compilation Guide|Compilation-Guide]]
 - [[Translation Guide|Translation-Guide]]
-- [[Compiling under Linux|Compilation-Guide]]
